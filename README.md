@@ -8,7 +8,7 @@ social.js, firebase-config.js, admin.html, firestore.rules, README.md
 
 ## Publish
 Upload all files to the repo root, then Settings > Pages > Branch main / root.
-In index.html put your own YouTube Data API key in API_KEY and restrict it to https://YOURNAME.github.io/*
+In index.html put your own YouTube Data API key in API_KEY and restrict it to https://lostwebsite.github.io/*
 
 ## Accounts, friends and chat (optional, needs Firebase)
 1. console.firebase.google.com > Add project (turn Analytics off).
